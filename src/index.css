@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply antialiased text-[#1A1A2E] bg-white m-0;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-xl font-semibold text-white
+      bg-gradient-to-r from-[#FF6B35] to-[#FF8F65]
+      hover:from-[#e85d2a] hover:to-[#FF6B35]
+      transition-all duration-300 shadow-lg shadow-[#FF6B35]/25
+      hover:shadow-xl hover:shadow-[#FF6B35]/30 active:scale-95 cursor-pointer;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-xl font-semibold
+      border-2 border-[#FF6B35] text-[#FF6B35]
+      hover:bg-[#FF6B35] hover:text-white
+      transition-all duration-300 cursor-pointer;
+  }
+  .section-padding {
+    @apply py-16 md:py-24 lg:py-28;
+  }
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-2xl hover:-translate-y-1;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
